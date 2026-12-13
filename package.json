@@ -1,0 +1,6 @@
+"scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "export": "next build",
+  "deploy": "next build && touch out/.nojekyll"
+}
